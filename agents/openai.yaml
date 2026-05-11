@@ -1,0 +1,9 @@
+interface:
+  display_name: "AI API 模型验真器"
+  short_description: "验证当前 Agent 或中转 API 的模型一致性"
+  brand_color: "#0F766E"
+  default_prompt: "Use $token-relay-auditor to 验一下当前模型，并给出模型一致性检测报告。"
+
+policy:
+  allow_implicit_invocation: true
+
